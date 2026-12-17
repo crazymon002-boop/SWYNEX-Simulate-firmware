@@ -1,0 +1,5 @@
+test_id,test_case,expected_result,observed_result,pass_fail,evidence
+T01,Normal reading below threshold,NORMAL,NORMAL (42 <= 60),PASS,Synthetic case TEST-001; simulated read result
+T02,Threshold exceeded,ALERT,ALERT (71 > 56),PASS,Synthetic case TEST-002; simulated read result
+T03,Empty input,Reject empty dataset,Rejected: Input CSV contains zero data records,PASS,Empty dataset guard raises ValueError
+T04,Unsupported sensor,Reject unsupported sensor,Rejected: unsupported sensor humidity,PASS,Synthetic case TEST-004; validation rule

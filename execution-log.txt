@@ -1,0 +1,8 @@
+Input: practice-data.csv
+Records read: 24
+Processed: 24
+Rejected: 0
+NORMAL: 11
+ALERT: 13
+Errors: None
+Simulation completed.
